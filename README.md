@@ -21,6 +21,7 @@ The note, in Markdown. Images go in `public/images/` and are referenced as `/ima
 Push to `main` and it's live. See [AGENTS.md](AGENTS.md) for the details.
 
 ```sh
+nix develop   # dev shell: Node 24, npm, gh
 npm ci
 npm run dev     # http://localhost:3000/notes/
 npm run check   # format, lint, typecheck, build

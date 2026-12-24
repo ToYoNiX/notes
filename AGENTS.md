@@ -56,12 +56,16 @@ Anything dynamic happens in the browser, against an external service if needed.
 ## Commands
 
 ```sh
+nix develop   # dev shell: Node 24, npm, gh
 npm ci
 npm run dev          # http://localhost:3000/<repo-name>/
 npm run check        # format, lint, typecheck, build: what CI runs
 npm run preview      # serve the static export from ./out
 npm run kit:update   # pull the newest compatible @toyonix/web-kit
 ```
+
+The toolchain comes from `flake.nix`. To run one command without entering the shell, use
+`nix develop -c <command>`, e.g. `nix develop -c npm run check`.
 
 ## Dependencies and deploys
 
